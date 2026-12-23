@@ -1,0 +1,33 @@
+{
+  "names": [
+    "Plastic bottle",
+    "Glass bottle & jar",
+    "Aluminium can",
+    "Steel can",
+    "Plastic cap & lid",
+    "Other metal",
+    "Pop tab",
+    "Cardboard",
+    "Drink carton",
+    "Paper",
+    "Tissue",
+    "Paper cup",
+    "Plastic cup",
+    "Styrofoam",
+    "Plastic bag & film",
+    "Plastic wrapper",
+    "Plastic container",
+    "Straw",
+    "Other plastic",
+    "Cigarette",
+    "Broken glass",
+    "Aluminium foil",
+    "Rope & string",
+    "Other litter"
+  ],
+  "imgsz": 640,
+  "task": "detect",
+  "source": "best.pt",
+  "exported": "20261222-134210",
+  "ultralytics": "8.4.239"
+}
